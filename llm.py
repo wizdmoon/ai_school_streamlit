@@ -17,6 +17,10 @@ from langchain_core.runnables.history import RunnableWithMessageHistory
 from langchain_core.prompts import ChatPromptTemplate, FewShotChatMessagePromptTemplate
 from config import answer_examples
 
+
+# pip freeze > requirements.txt
+
+
 index_name = 'tax-index'
 store = {}
 
